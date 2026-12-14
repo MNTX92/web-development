@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Vilnius | Attractions</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+<!-- Skip navigation link -->
+<a href="#main-content" class="skip-link">Skip to main content</a>
+    <!-- header -->
+    <header>
+        <h1>Discover Vilnius</h1>
+        <p>Explore the heart of Lithuania</p>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="attractions.html" aria-current="page">Attractions</a></li>
+            <li><a href="favourites.html">Favourites</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+<main id="main-content" tabindex="-1">
+        <!-- Page title -->
+        <section class="page-banner">
+            <h2>Explore Vilnius</h2>
+            <p>Discover the best places to visit in Lithuania's capital.</p>
+        </section>
+
+        <!-- Search and category filter -->
+        <section class="search-section">
+
+            <div class="search-box">
+                <label for="search">Search attractions</label>
+                <input type="search" id="search" placeholder="Search by name or keyword...">
+            </div>
+
+            <div class="search-box">
+                <label for="category">Filter by category</label>
+                <select id="category">
+                    <option value="all">All categories</option>
+                    <option value="landmark">Landmarks</option>
+                    <option value="culture">Culture</option>
+                    <option value="nature">Nature</option>
+                </select>
+            </div>
+
+        </section>
+
+        <!-- List of attractions -->
+        <section class="attractions-section">
+            <h2>Places to Visit</h2>
+
+            <div class="attractions-grid">
+
+                <!-- Gediminas Tower -->
+                <article class="attraction-card" data-category="landmark" data-id="gediminas">
+
+                    <img src="media/images/gediminas.jpg" alt="Gediminas Tower overlooking Vilnius">
+
+                    <div class="card-content">
+                        <span class="category-label">Landmark</span>
+                        <h3>Gediminas Tower</h3>
+                        <p class="location">Location: Castle Hill</p>
+
+                        <p>A historic castle tower with beautiful views of Vilnius.</p>
+
+                        <div class="extra-details" hidden>
+                            <p>Visitors can learn about the history of the castle and enjoy views of the Old Town.</p>
+                        </div>
+
+                        <button class="details-button" aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <button class="favourite-button">
+                            Add to Favourites
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Vilnius Cathedral -->
+                <article class="attraction-card" data-category="landmark" data-id="cathedral">
+
+                    <img src="media/images/cathedral.jpg" alt="Vilnius Cathedral">
+
+                    <div class="card-content">
+                        <span class="category-label">Landmark</span>
+                        <h3>Vilnius Cathedral</h3>
+                        <p class="location">Location: Cathedral Square</p>
+
+                        <p>A famous religious and historical building in the city centre.</p>
+
+                        <div class="extra-details" hidden>
+                            <p>The cathedral is known for its architecture and importance in Lithuanian history.</p>
+                        </div>
+
+                        <button class="details-button" aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <button class="favourite-button">
+                            Add to Favourites
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Vilnius Old Town -->
+                <article class="attraction-card" data-category="culture" data-id="oldtown">
+
+                    <img src="media/images/oldtown.jpg" alt="Historic buildings of Vilnius Old Town">
+
+                    <div class="card-content">
+                        <span class="category-label">Culture</span>
+                        <h3>Vilnius Old Town</h3>
+                        <p class="location">Location: Historic city centre</p>
+
+                        <p>Historic streets, traditional buildings and local cafés.</p>
+
+                        <div class="extra-details" hidden>
+                            <p>The Old Town is a UNESCO World Heritage Site with many old buildings and churches.</p>
+                        </div>
+
+                        <button class="details-button" aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <button class="favourite-button">
+                            Add to Favourites
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Three Crosses Hill -->
+                <article class="attraction-card" data-category="landmark" data-id="threecrosses">
+
+                    <img src="media/images/cross.jpg" alt="Three white crosses on a hill in Vilnius">
+
+                    <div class="card-content">
+                        <span class="category-label">Landmark</span>
+                        <h3>Three Crosses Hill</h3>
+                        <p class="location">Location: Kalnai Park</p>
+
+                        <p>A famous monument with views across the city.</p>
+
+                        <div class="extra-details" hidden>
+                            <p>The hill is a popular place for walking and watching the sunset.</p>
+                        </div>
+
+                        <button class="details-button" aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <button class="favourite-button">
+                            Add to Favourites
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Bernardine Garden -->
+                <article class="attraction-card" data-category="nature" data-id="garden">
+
+                    <img src="media/images/garden.jpg" alt="Green spaces in Bernardine Garden">
+
+                    <div class="card-content">
+                        <span class="category-label">Nature</span>
+                        <h3>Bernardine Garden</h3>
+                        <p class="location">Location: Near the Vilnia River</p>
+
+                        <p>A peaceful park with gardens, fountains and walking paths.</p>
+
+                        <div class="extra-details" hidden>
+                            <p>The garden is a good place for families, walking and relaxing in the city centre.</p>
+                        </div>
+
+                        <button class="details-button" aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <button class="favourite-button">
+                            Add to Favourites
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Uzupis District -->
+                <article class="attraction-card" data-category="culture" data-id="uzupis">
+
+                    <img src="media/images/uzupis.jpg" alt="View of the Užupis district in Vilnius">
+
+                    <div class="card-content">
+                        <span class="category-label">Culture</span>
+                        <h3>Užupis District</h3>
+                        <p class="location">Location: Užupis</p>
+
+                        <p>A creative neighbourhood known for its art and culture.</p>
+
+                        <div class="extra-details" hidden>
+                            <p>Visitors can find art galleries, sculptures, cafés and the famous Užupis Constitution.</p>
+                        </div>
+
+                        <button class="details-button" aria-expanded="false">
+                            View Details
+                        </button>
+
+                        <button class="favourite-button">
+                            Add to Favourites
+                        </button>
+                    </div>
+
+                </article>
+
+            </div>
+
+            <!-- Message when nothing is found -->
+            <p id="no-results" role="status" hidden>
+                No attractions found. Please try another search.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <p>&copy; 2026 Discover Vilnius. All rights reserved.</p>
+        <p>City Guide Website | Web Development Project</p>
+    </footer>
+
+</body>
+
+</html>

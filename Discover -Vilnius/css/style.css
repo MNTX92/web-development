@@ -1,0 +1,777 @@
+
+/* General page style */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f3eb;
+    color: #26332e;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #153d32;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 5px 0;
+    color: #e5b94e;
+}
+
+/* Navigation menu */
+
+nav {
+    background-color: #102e26;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 16px 22px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: #e5b94e;
+    color: #153d32;
+}
+
+/* Home page banner */
+
+.hero {
+    min-height: 450px;
+    background-color: #153d32;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.55)
+    ), url("../media/images/vilnius-banner.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* Home page button */
+
+.button {
+    display: inline-block;
+    background-color: #e5b94e;
+    color: #153d32;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* Home page introduction */
+
+.introduction {
+    max-width: 1000px;
+    margin: auto;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.introduction h2,
+.featured h2 {
+    color: #153d32;
+    font-size: 30px;
+}
+
+.introduction p {
+    font-size: 18px;
+}
+
+/* Featured attractions */
+
+.featured {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 20px 60px;
+}
+
+.featured h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.attraction-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Attraction cards */
+
+.attraction-card {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+.attraction-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.attraction-card h3 {
+    color: #153d32;
+    padding: 0 20px;
+    font-size: 23px;
+}
+
+.attraction-card p {
+    padding: 0 20px 20px;
+}
+
+/* Keyboard focus */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #b87900;
+    outline-offset: 4px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #153d32;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* Page banners */
+
+.page-banner {
+    background: linear-gradient(135deg, #153d32, #326b53);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.page-banner h2 {
+    font-size: 42px;
+    margin: 0 0 10px;
+}
+
+.page-banner p {
+    font-size: 18px;
+    margin: 0;
+}
+
+/* Search and filter */
+
+.search-section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    display: flex;
+    gap: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.search-box {
+    flex: 1;
+    min-width: 0;
+}
+
+.search-box label {
+    display: block;
+    font-weight: bold;
+    color: #153d32;
+    margin-bottom: 10px;
+}
+
+.search-box input,
+.search-box select {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #888;
+    border-radius: 8px;
+    background-color: white;
+}
+
+.search-box input:focus,
+.search-box select:focus {
+    outline: 2px solid #326b53;
+    outline-offset: 2px;
+}
+
+/* Attractions page */
+
+.attractions-section {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 20px 25px 60px;
+}
+
+.attractions-section h2 {
+    text-align: center;
+    font-size: 34px;
+    color: #153d32;
+    margin-bottom: 35px;
+}
+
+.attractions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.attractions-grid .attraction-card {
+    background-color: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.attractions-grid .attraction-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.16);
+}
+
+.attractions-grid .attraction-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Card text */
+
+.card-content {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.card-content h3 {
+    color: #153d32;
+    font-size: 24px;
+    padding: 0;
+    margin: 15px 0 8px;
+}
+
+.card-content p {
+    padding: 0;
+    margin: 8px 0 15px;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.category-label {
+    align-self: flex-start;
+    display: inline-block;
+    background-color: #e5b94e;
+    color: #153d32;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 5px 14px;
+    border-radius: 20px;
+}
+
+.card-content .location {
+    font-size: 13px;
+    color: #52635a;
+    font-weight: bold;
+}
+
+/* Attraction buttons */
+
+.details-button,
+.favourite-button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.details-button {
+    background-color: #153d32;
+    color: white;
+    margin-top: auto;
+}
+
+.details-button:hover {
+    background-color: #326b53;
+}
+
+.favourite-button {
+    background-color: #e5b94e;
+    color: #153d32;
+    margin-top: 10px;
+}
+
+.favourite-button:hover {
+    background-color: #d4a52e;
+}
+
+/* Extra information */
+
+.extra-details {
+    background-color: #f5f3eb;
+    border-left: 4px solid #153d32;
+    border-radius: 5px;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+/* Hide elements */
+
+[hidden] {
+    display: none !important;
+}
+
+#no-results {
+    text-align: center;
+    padding: 30px;
+    font-weight: bold;
+}
+
+/* Favourites page */
+
+.favourites-section {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+#favourites-count {
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+#empty-favourites {
+    padding: 30px;
+    text-align: center;
+}
+
+.remove-button {
+    background-color: #a83232;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 15px;
+    width: 100%;
+}
+
+.remove-button:hover {
+    background-color: #812626;
+}
+
+/* About page */
+
+.about-intro {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.about-intro img {
+    width: 50%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.about-intro div {
+    flex: 1;
+}
+
+.about-intro p {
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+/* About information cards */
+
+.about-grid {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.about-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    border-top: 4px solid #c9a44c;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.about-card h2 {
+    color: #153d32;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    line-height: 1.7;
+}
+
+/* City facts table */
+
+.city-facts {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.city-facts h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.city-facts table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.city-facts th,
+.city-facts td {
+    padding: 16px;
+    border: 1px solid #dddddd;
+    text-align: left;
+}
+
+.city-facts th {
+    background-color: #153d32;
+    color: white;
+    width: 40%;
+}
+
+/* Explore attractions section */
+
+.about-cta {
+    background-color: #153d32;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: 40px;
+}
+
+.about-cta p {
+    margin: 15px 0 25px;
+}
+
+.explore-button {
+    display: inline-block;
+    background-color: #e5b94e;
+    color: #153d32;
+    padding: 14px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.explore-button:hover {
+    background-color: #f1ce78;
+}
+
+/* Contact page */
+
+.contact-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 30px;
+}
+
+.contact-info,
+#contact-form {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    min-width: 0;
+}
+
+.contact-info h2,
+#contact-form h2 {
+    color: #153d32;
+    margin-bottom: 20px;
+}
+
+.contact-info h3 {
+    color: #153d32;
+    margin-top: 25px;
+}
+
+.contact-info p {
+    line-height: 1.7;
+    margin: 12px 0;
+}
+
+.contact-info a {
+    color: #153d32;
+    font-weight: bold;
+}
+
+/* Contact form */
+
+#contact-form label {
+    display: block;
+    font-weight: bold;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #888;
+    border-radius: 6px;
+    font: inherit;
+}
+
+#contact-form textarea {
+    resize: vertical;
+}
+
+#contact-form input:focus,
+#contact-form select:focus,
+#contact-form textarea:focus {
+    outline: 2px solid #153d32;
+    outline-offset: 2px;
+}
+
+/* Send message button */
+
+.submit-button {
+    background-color: #153d32;
+    color: white;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    margin-top: 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.submit-button:hover {
+    background-color: #245b49;
+}
+
+/* Form messages */
+
+#form-feedback {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-error {
+    color: #a83232;
+}
+
+.form-success {
+    color: #216b37;
+}
+
+/* Tablet and desktop screens */
+
+@media (min-width: 768px) {
+
+    .attraction-container {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .attraction-card {
+        flex: 1 1 40%;
+    }
+
+    .hero h2 {
+        font-size: 52px;
+    }
+}
+
+@media (min-width: 1024px) {
+
+    .attraction-card {
+        flex: 1 1 25%;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .hero h2 {
+        font-size: 64px;
+    }
+}
+
+/* Smaller screens */
+
+@media (max-width: 1023px) {
+
+    .attractions-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .search-section {
+        margin: 25px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .about-intro {
+        flex-direction: column;
+    }
+
+    .about-intro img {
+        width: 100%;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobile screens */
+
+@media (max-width: 600px) {
+
+    .attractions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .search-section {
+        flex-direction: column;
+    }
+
+    .page-banner h2 {
+        font-size: 30px;
+    }
+
+    .page-banner p {
+        font-size: 16px;
+    }
+
+    .attractions-section {
+        padding: 15px 15px 40px;
+    }
+}
+/* Skip navigation link */
+
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 10px;
+    background-color: #153d32;
+    color: white;
+    padding: 12px 20px;
+    z-index: 1000;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+/* Reduce movement for accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .attraction-card:hover,
+    .attractions-grid .attraction-card:hover,
+    .button:hover {
+        transform: none;
+    }
+}

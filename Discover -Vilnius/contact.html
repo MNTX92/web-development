@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Discover Vilnius</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- header -->
+    <header>
+        <h1>Discover Vilnius</h1>
+        <p>Explore the heart of Lithuania</p>
+    </header>
+
+    <!-- Navigation menu -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="attractions.html">Attractions</a></li>
+            <li><a href="favourites.html">Favourites</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <!-- title -->
+        <section class="page-banner">
+            <h2>Contact Us</h2>
+            <p>Contact us if you have any questions about Vilnius.</p>
+        </section>
+
+        <section class="contact-container">
+
+            <!-- Contact information -->
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+
+                <p>Use the contact form if you have questions about Vilnius or its attractions.</p>
+
+                <h3>Location</h3>
+                <p>Vilnius, Lithuania</p>
+
+                <h3>Visitor Information</h3>
+                <p>For more information, visit the official tourism website.</p>
+
+                <a href="https://www.govilnius.lt/">
+                    Official Vilnius Tourism Website
+                </a>
+            </div>
+
+            <!-- Contact form -->
+            <form id="contact-form" novalidate>
+
+                <h2>Send a Message</h2>
+                <p>This is a demo form. Messages are not sent.</p>
+
+                <!-- Name -->
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your full name" required>
+
+                <!-- Email -->
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email address" required>
+
+                <!-- Subject options -->
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject" required>
+                    <option value="">Select a subject</option>
+                    <option value="tourism">Tourism Information</option>
+                    <option value="attractions">Attractions</option>
+                    <option value="feedback">Website Feedback</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <!-- Message -->
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6"
+                          placeholder="Write your message" required></textarea>
+
+                <!-- Submit button -->
+                <button type="submit" class="submit-button">
+                    Send Message
+                </button>
+
+                <!-- Form validation message -->
+                <p id="form-feedback" role="status"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- footer -->
+    <footer>
+        <p>&copy; 2026 Discover Vilnius</p>
+    </footer>
+
+</body>
+
+</html>
